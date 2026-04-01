@@ -1,22 +1,4 @@
 
-// import ArticlesPage from './article/page'
-// import Footer from './components/Footer'
-// import Header from './components/Header'
-
-// const page = () => {
-//   return (
-//     <> <Header />
-//     <ArticlesPage />
-//     <Footer />
-//     </>
-//   )
-// }
-
-// export default page
-
-
-
-
 "use client";
 
 import ArticlesPage from "./article/page";
